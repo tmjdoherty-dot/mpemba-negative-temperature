@@ -12,9 +12,13 @@ Hold the particle at the bath temperature in the inverted, rescaled potential κ
 
 **Is that still a *thermal* Mpemba effect?**
 That's an open question. The start has the exact Gibbs form at β < 0, but it's prepared by changing the potential, not by heating. (The same rescaling gives any positive-temperature start too.) How the field should classify it? I wouldn't know!
+In quantum spin systems the question is easier. For spins whose Hamiltonian is a Zeeman term, a global π pulse maps the Gibbs state at β exactly onto the Gibbs state at −β, the standard negative spin temperature of Purcell and Pound (1951). The bath stays positive there too. See "The quantum version" below and [`quantum/`](quantum/README.md).
 
 **How do you order "hot" and "cold" when T can be negative?**
 By β = 1/T, not T. Smaller β is hotter, so every negative temperature is hotter than T = ∞, and the β line runs continuously from the ground state (β = +∞) through T = ∞ (β = 0) to the top state (β = −∞).
+
+**Real systems don't have infinite walls. Is there a physical system where a negative-temperature start is natural?**
+Yes: spins in a magnetic field. Their energy is bounded with no walls, and a global π pulse turns the equilibrium state into an exact negative-temperature Gibbs state (as in Purcell and Pound's experiment). Relaxing under a positive-temperature bath with correlated noise, the overlap has a zero at T* = −T_b(1 − λ/μ). For long-lived singlet order T* ≈ −T_b, so ordinary inversion recovery is almost the Mpemba start. See the quantum folder for details and limits: the effect needs β_b ħω ≈ 0.1–1.
 
 ## Summary
 
@@ -24,6 +28,7 @@ If the overlap a₂ is followed along the whole inverse-temperature line, throug
 - With linear tails there is no negative temperature, and the same zero sits at positive T: it is the strong effect at T_h ≈ 12 T_b.
 - Moving one wall out continuously carries the zero from one regime to the other, through T = ∞.
 - In random Markov chains, with a warm bath, the strong zero behind a weak direct Mpemba effect lies only at negative temperature in 71–90% of cases. Counting dips as well as zeros, the point behind it lies at negative temperature in 77–91% of cases at every bath temperature tested, and at positive temperature in only 0.1–2%.
+- In open quantum systems (Lindblad/Davies dynamics, 2–3 spins), the β-line picture carries over exactly. For Zeeman spins with dipolar-type relaxation the negative-T zero has a closed form: T\* = −T_b(1 − λ/μ), with μ = 1/T₁ and λ the slow-mode rate. With long-lived singlet order, T\* → −T_b, so a π pulse on the equilibrium state is almost the Mpemba start (details in [`quantum/`](quantum/README.md)).
 
 ### Definitions (fixed from this draft on)
 
@@ -193,6 +198,19 @@ A rule of thumb for the depth. The inverted potential needed for T* has depth |�
 
 The protocol tolerates calibration error. With κ off by 10%, the slow-mode amplitude is 4% of a T = ∞ start's; off by 30%, it is 18%. A 50-bin histogram from 10⁴ trajectories has L1 noise of roughly 0.05, so the difference should be visible with ensembles of the size used in the linear-tail paper's simulations (5,000–10,000 particles). That paper lists large, accurate effective temperatures as an open experimental issue; this start needs none.
 
+## The quantum version
+
+Negative temperature is awkward in a Langevin setting but standard in spin systems, where a π pulse makes it. The folder [`quantum/`](quantum/README.md) repeats the question for Lindblad dynamics (Davies, Bloch–Redfield, local baths) on 2–3 spins-½ by exact diagonalisation. The short version:
+
+- **Same theorems.** For a thermal start the overlap is Σ_k Tr(Π_k L₂) e^{−βE_k}/Z under any linear generator, so the three exact facts above hold unchanged. That held in 100% of about 6,900 random instances.
+- **Quantum effects only restrict.** Davies coherence modes are invisible to every thermal start. Under Bloch–Redfield (non-secular) or local-bath dynamics, the slowest visible mode is often oscillatory (0.2–28% and 49–93% of instances). Then no strong zero occurs, only near misses.
+- **A closed form at hot baths.** For Zeeman spins (the π pulse gives the exact negative-T Gibbs state) with dipolar-type relaxation, the zero sits at T\* = −T_b(1 − λ/μ), with μ = 1/T₁, whenever the slowest visible mode is flip-even. There is no positive-T zero at leading order. The formula was derived before the test and checked to four digits in a physical dipolar pair.
+- **Long-lived singlet order.** T\* → −T_b, so the π-pulsed equilibrium state (inversion recovery) is nearly the Mpemba start. The start at T\* reaches 10⁻⁴ of equilibrium 16–20× sooner than any hot positive-T start, from farther away.
+- **Interacting Hamiltonians.** Once H contains interactions, the π-pulsed state is no longer a Gibbs state of H, and its zero moves by 0.9–2.9× in β.
+- **Platforms.** Transmon T₁ cascades and other one-quantum ladders cannot show the effect at any T. Room-temperature NMR is about 10⁻¹⁰ too weak. Electron-spin pairs at 1–4 K, or qubits with engineered baths, sit in the right range (β_b ħω ≈ 0.1–1).
+
+No quantum paper found so far starts relaxation from a negative-temperature Gibbs state. One NMR experiment ([arXiv:2509.13451](https://arxiv.org/pdf/2509.13451)) has relaxed what is, in this language, a negative-spin-temperature start, without framing it that way.
+
 ## Caveats and questions for you
 
 What has not been checked:
@@ -202,12 +220,14 @@ What has not been checked:
 - The linear-tail orientation (steep tail on the shallow side) is our reading; the other orientation gave no positive-T zero.
 - All percentages depend on the definitions in the box. A looser weak-effect definition (the hottest turning point of a₂) gave about 50%, partly because it picks up numerical noise on cold plateaus.
 - The speedup numbers are for L₋ = 1.5; the eigenvalue ratio that sets the asymptote is the same at L₋ = 3.
+- The quantum results are weak-coupling and Markovian, the hot-bath formula is leading order in β_b W (13% off at β_b ħω = 1), and the random ensembles are small and hand-built.
 
 Open Questions:
 
 1. Is a negative-temperature start realistic in your setups, for example a feedback trap that imposes the inverted, rescaled potential before the quench?
 2. In the linear-tail model, does the strong zero at T_h ≈ 12 T_b come from the same mechanism you describe for the wall, now seen on the positive side of the β line?
 3. Is there a counting argument for why a₂ usually keeps its sign through T = ∞?
+4. Quantum version: is there a spin system (an ESR biradical, a qubit pair with a shared bath) with measured T₁ and singlet or two-spin-order lifetimes, where T\* = −T_b(1 − λ/μ) could be tested?
 
 What has been tried on question 3, so far:
 
@@ -229,6 +249,8 @@ What has been tried on question 3, so far:
 | `code/m9_*`, `code/m10*` | Cold baths, speed limits, committor picture, inverted-depth rule |
 | `code/results/` | Text output of every run (plus small `.npy`/`.npz` data) |
 | `notes/working_notes.md` | Running notes with every round of checks and corrections |
+| `quantum/README.md` | The quantum version: Lindblad/Davies dynamics, the hot-bath formula, singlet order, platforms |
+| `quantum/code/` | `qcore.py` (generators, left eigen-operators, a(β)) and `q1`–`q6`, with outputs in `quantum/code/results/` |
 
 ## Running
 
@@ -240,3 +262,13 @@ python m2_wall_negT.py
 ```
 
 `code/results/m5b_rows.npy` (71 MB) is not included; `m5b_ensembles.py` regenerates it. Run times on 12 cores range from seconds to about 10 minutes per script.
+
+The quantum scripts run from inside `quantum/code/` (`q1_solomon.py` also imports `code/mpemba_core.py`):
+
+```
+cd quantum/code
+python q6_singlet_pair.py
+```
+
+Each takes under about 3.5 minutes on 12 cores.
+
