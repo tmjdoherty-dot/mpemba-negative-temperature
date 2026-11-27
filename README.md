@@ -1,6 +1,6 @@
 # Mpemba zeros on the whole β line: two papers, one zero pair (draft)
 
-Draft, 2026-11-27
+Author: Thomas Doherty, with computational and Theory assistance from Claude (Anthropic)
 
 ## Summary
 
@@ -181,7 +181,7 @@ The protocol tolerates calibration error. With κ off by 10%, the slow-mode ampl
 
 ## Caveats and questions for you
 
-What we have not checked:
+What has not been checked:
 
 - Everything here is exact numerics on lattice discretisations and small Markov chains; no experiment and no proof beyond the three facts above.
 - The two parameters the papers leave open were chosen by us: L₋ ≈ 3 for the wall paper's Fig. 3, and F_max = 25 for the linear-tail Figs 3/7. Each was picked because it reproduces the reported temperatures.
@@ -189,13 +189,13 @@ What we have not checked:
 - All percentages depend on the definitions in the box. A looser weak-effect definition (the hottest turning point of a₂) gave about 50%, partly because it picks up numerical noise on cold plateaus.
 - The speedup numbers are for L₋ = 1.5; the eigenvalue ratio that sets the asymptote is the same at L₋ = 3.
 
-Questions we would like your view on:
+Open Questions:
 
 1. Is a negative-temperature start realistic in your setups, for example a feedback trap that imposes the inverted, rescaled potential before the quench?
 2. In the linear-tail model, does the strong zero at T_h ≈ 12 T_b come from the same mechanism you describe for the wall, now seen on the positive side of the β line?
 3. Is there a counting argument for why a₂ usually keeps its sign through T = ∞?
 
-What we tried on question 3, so far:
+What has been tried on question 3, so far:
 
 - Zeros spread uniformly in mean energy (infinite temperature then sits mid-range): predicted 72–96% of zeros at negative T against the observed fraction; wrong, no correlation across ensembles.
 - A fair coin for the sign of a₂(T = ∞): wrong, the sign agrees with a₂(T_c) 78–93% of the time.
