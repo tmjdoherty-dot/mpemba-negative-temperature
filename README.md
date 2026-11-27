@@ -12,13 +12,12 @@ Hold the particle at the bath temperature in the inverted, rescaled potential κ
 
 **Is that still a *thermal* Mpemba effect?**
 That's an open question. The start has the exact Gibbs form at β < 0, but it's prepared by changing the potential, not by heating. (The same rescaling gives any positive-temperature start too.) How the field should classify it? I wouldn't know!
-In quantum spin systems the question is easier. For spins whose Hamiltonian is a Zeeman term, a global π pulse maps the Gibbs state at β exactly onto the Gibbs state at −β, the standard negative spin temperature of Purcell and Pound (1951). The bath stays positive there too. See "The quantum version" below and [`quantum/`](quantum/README.md).
 
 **How do you order "hot" and "cold" when T can be negative?**
 By β = 1/T, not T. Smaller β is hotter, so every negative temperature is hotter than T = ∞, and the β line runs continuously from the ground state (β = +∞) through T = ∞ (β = 0) to the top state (β = −∞).
 
 **Real systems don't have infinite walls. Is there a physical system where a negative-temperature start is natural?**
-Yes: spins in a magnetic field. Their energy is bounded with no walls, and a global π pulse turns the equilibrium state into an exact negative-temperature Gibbs state (as in Purcell and Pound's experiment). Relaxing under a positive-temperature bath with correlated noise, the overlap has a zero at T* = −T_b(1 − λ/μ). For long-lived singlet order T* ≈ −T_b, so ordinary inversion recovery is almost the Mpemba start. See the quantum folder for details and limits: the effect needs β_b ħω ≈ 0.1–1.
+Yes: spins in a magnetic field. Their energy is bounded with no walls, and a global π pulse turns the equilibrium state into an exact negative-temperature Gibbs state (as in Purcell and Pound's experiment). Relaxing under a positive-temperature bath with correlated noise, the overlap has a zero at T* = −T_b(1 − λ/μ). For long-lived singlet order T* ≈ −T_b, so ordinary inversion recovery is almost the Mpemba start. See the quantum folder for details and limits: the effect needs β_b ħω ≈ 0.1–1. See "The quantum version" below and [`quantum/`](quantum/README.md).
 
 ## Summary
 
