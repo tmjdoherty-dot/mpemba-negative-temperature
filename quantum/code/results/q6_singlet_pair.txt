@@ -1,0 +1,30 @@
+1. formula check (mu, lam from beta_b -> 0)
+     r        mu       lam  lam/mu   pred k | measured beta*/beta_b at beta_b = 0.05, 0.25, 0.5, 1, 2
+  0.02   0.05506   0.00018   0.003  -1.0032 |  -1.0034  -1.0036  -1.0036  -1.0069  -1.0285   (parity +1.00)
+  0.05   0.05549   0.00110   0.020  -1.0203 |  -1.0207  -1.0219  -1.0262  -1.0439  -1.2686   (parity +1.00)
+  0.10   0.05704   0.00442   0.077  -1.0840 |  -1.0840  -1.0903  -1.1088  -1.2045     none   (parity +1.00)
+  0.20   0.06321   0.01766   0.279  -1.3876 |  -1.3884  -1.4233  -1.5517     none     none   (parity +1.00)
+  0.30   0.07350   0.03967   0.540  -2.1728 |  -2.1786  -2.3607  -4.6667     none     none   (parity +1.00)
+  0.50   0.10642   0.10642   1.000      nan |     none     none     none     none     none   (parity -1.00)
+  0.70   0.15581   0.15581   1.000      nan |     none     none     none     none     none   (parity -1.00)
+  1.00   0.26075   0.26075   1.000      nan |     none     none     none     none     none   (parity -1.00)
+
+2. relaxation, r = 0.2, beta_b = 0.5 (w beta_b = 1)
+  r=0.2 beta_b=0.5: beta*=-0.7758 (beta*/beta_b=-1.552), rates: slow visible 0.01615, next visible faster ones [0.0161 0.0221 0.0221 0.042  0.0451]
+    eps=0.01: T* (zero): 78.48, -T_b (pi on eq.): 101.2, T = inf: 126.3, T = 2 T_b: 101.2, T = 1.2 T_b: 48.75 | T* vs best hot positive: x0.62
+    eps=0.001: T* (zero): 130.4, -T_b (pi on eq.): 238.3, T = inf: 270.6, T = 2 T_b: 246, T = 1.2 T_b: 184.9 | T* vs best hot positive: x1.42
+    eps=0.0001: T* (zero): 179.1, -T_b (pi on eq.): 383.7, T = inf: 422, T = 2 T_b: 396, T = 1.2 T_b: 327.4 | T* vs best hot positive: x1.83
+    eps=1e-05: T* (zero): 230.9, -T_b (pi on eq.): 527, T = inf: 561.5, T = 2 T_b: 544, T = 1.2 T_b: 479.1 | T* vs best hot positive: x2.08
+    initial distances: T* (zero): 0.609, -T_b (pi on eq.): 0.462, T = inf: 0.284, T = 2 T_b: 0.147, T = 1.2 T_b: 0.049
+  r=0.2 beta_b=0.25: beta*=-0.3558 (beta*/beta_b=-1.423), rates: slow visible 0.01721, next visible faster ones [0.0172 0.027  0.027  0.042  0.0439]
+    eps=0.01: T* (zero): 58.98, -T_b (pi on eq.): 60.88, T = inf: 57.13, T = 2 T_b: 42.94, T = 1.2 T_b: 18.22 | T* vs best hot positive: x0.31
+    eps=0.001: T* (zero): 104.4, -T_b (pi on eq.): 148.1, T = inf: 179.1, T = 2 T_b: 157.8, T = 1.2 T_b: 101.2 | T* vs best hot positive: x0.97
+    eps=0.0001: T* (zero): 148.1, -T_b (pi on eq.): 279.3, T = inf: 317.1, T = 2 T_b: 297.6, T = 1.2 T_b: 238.3 | T* vs best hot positive: x1.61
+    eps=1e-05: T* (zero): 190.9, -T_b (pi on eq.): 422, T = inf: 449.7, T = 2 T_b: 435.6, T = 1.2 T_b: 371.7 | T* vs best hot positive: x1.95
+    initial distances: T* (zero): 0.307, -T_b (pi on eq.): 0.245, T = inf: 0.137, T = 2 T_b: 0.071, T = 1.2 T_b: 0.024
+  r=0.05 beta_b=0.5: beta*=-0.5131 (beta*/beta_b=-1.026), rates: slow visible 0.00103, next visible faster ones [0.001  0.0119 0.0119 0.0327 0.0341]
+    eps=0.01: T* (zero): 94.94, -T_b (pi on eq.): 101.2, T = inf: 1652, T = 2 T_b: 1323, T = 1.2 T_b: 383.7 | T* vs best hot positive: x4.04
+    eps=0.001: T* (zero): 168.1, -T_b (pi on eq.): 848.3, T = inf: 3892, T = 2 T_b: 3653, T = 1.2 T_b: 2660 | T* vs best hot positive: x15.82
+    eps=0.0001: T* (zero): 238.3, -T_b (pi on eq.): 3117, T = inf: 6266, T = 2 T_b: 5881, T = 1.2 T_b: 4861 | T* vs best hot positive: x20.40
+    eps=1e-05: T* (zero): 933.1, -T_b (pi on eq.): 5347, T = inf: 8607, T = 2 T_b: 8077, T = 1.2 T_b: 7114 | T* vs best hot positive: x7.62
+    initial distances: T* (zero): 0.470, -T_b (pi on eq.): 0.462, T = inf: 0.284, T = 2 T_b: 0.147, T = 1.2 T_b: 0.049

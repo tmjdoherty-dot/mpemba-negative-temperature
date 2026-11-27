@@ -1,0 +1,14 @@
+N=2 beta_b=0.5 davies   n=1000: slow complex 0.06, slow invisible to Gibbs 0.06, slowest visible complex 0.000
+   real visible (1000): neg-T zero 0.010, pos-T zero 0.009, sign rule 1000/1000, Laguerre bound 1000/1000, non-hermitian 0
+   inversion: anti-passive zero 0.011 parity-agree 1000/1000; pi-pulse zero 0.014 parity-agree 987/1000; beta0*/|beta*| (single zeros, n=5): median 0.608, IQR 0.594-0.757
+N=2 beta_b=0.5 redfield n=1000: slow complex 0.07, slow invisible to Gibbs 0.00, slowest visible complex 0.070
+   real visible (930): neg-T zero 0.014, pos-T zero 0.011, sign rule 930/930, Laguerre bound 930/930, non-hermitian 0
+   inversion: anti-passive zero 0.014 parity-agree 930/930; pi-pulse zero 0.015 parity-agree 915/930; beta0*/|beta*| (single zeros, n=5): median 0.621, IQR 0.443-5.597
+   complex visible: min|a| on beta<0 / max|a|: median 0.164, 10% 0.029, <0.01: 0.057
+N=2 beta_b=2.0 davies   n=1000: slow complex 0.29, slow invisible to Gibbs 0.29, slowest visible complex 0.000
+   real visible (1000): neg-T zero 0.004, pos-T zero 0.011, sign rule 1000/1000, Laguerre bound 1000/1000, non-hermitian 0
+   inversion: anti-passive zero 0.005 parity-agree 1000/1000; pi-pulse zero 0.002 parity-agree 995/1000; beta0*/|beta*| (single zeros, n=0): median nan, IQR nan-nan
+N=2 beta_b=2.0 redfield n=1000: slow complex 0.28, slow invisible to Gibbs 0.00, slowest visible complex 0.281
+   real visible (719): neg-T zero 0.003, pos-T zero 0.000, sign rule 719/719, Laguerre bound 719/719, non-hermitian 0
+   inversion: anti-passive zero 0.003 parity-agree 719/719; pi-pulse zero 0.000 parity-agree 717/719; beta0*/|beta*| (single zeros, n=0): median nan, IQR nan-nan
+   complex visible: min|a| on beta<0 / max|a|: median 0.303, 10% 0.014, <0.01: 0.075

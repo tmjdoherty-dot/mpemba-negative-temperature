@@ -1,0 +1,17 @@
+N=2 beta_b=0.5 s=0.0: no negative-T zeros in 3000
+N=2 beta_b=0.5 s=0.1: 1/3000 with neg-T zero | pi-pulse zero exists 1.00, parity agree 1.00; anti-passive exists 1.00, parity agree 1.00 | beta0*/|beta*| median 1.413 (within 10%: 0.00) | naive residual |a|/|a(T=inf)| median 2.049 | <top|P|g>^2 median 0.993
+N=2 beta_b=0.5 s=0.3: 6/3000 with neg-T zero | pi-pulse zero exists 1.00, parity agree 1.00; anti-passive exists 1.00, parity agree 1.00 | beta0*/|beta*| median 1.802 (within 10%: 0.00) | naive residual |a|/|a(T=inf)| median 1.707 | <top|P|g>^2 median 0.978
+N=2 beta_b=0.5 s=1.0: 22/3000 with neg-T zero | pi-pulse zero exists 0.64, parity agree 0.64; anti-passive exists 1.00, parity agree 1.00 | beta0*/|beta*| median 2.914 (within 10%: 0.00) | naive residual |a|/|a(T=inf)| median 1.699 | <top|P|g>^2 median 0.795
+N=2 beta_b=2.0 s=0.0: no negative-T zeros in 3000
+N=2 beta_b=2.0 s=0.1: 2/3000 with neg-T zero | pi-pulse zero exists 1.00, parity agree 1.00; anti-passive exists 1.00, parity agree 1.00 | beta0*/|beta*| median 1.039 (within 10%: 0.50) | naive residual |a|/|a(T=inf)| median 0.310 | <top|P|g>^2 median 0.996
+N=2 beta_b=2.0 s=0.3: 4/3000 with neg-T zero | pi-pulse zero exists 0.75, parity agree 0.75; anti-passive exists 1.00, parity agree 1.00 | beta0*/|beta*| median 1.399 (within 10%: 0.33) | naive residual |a|/|a(T=inf)| median 0.199 | <top|P|g>^2 median 0.964
+N=2 beta_b=2.0 s=1.0: 10/3000 with neg-T zero | pi-pulse zero exists 0.60, parity agree 0.60; anti-passive exists 1.00, parity agree 1.00 | beta0*/|beta*| median 1.736 (within 10%: 0.17) | naive residual |a|/|a(T=inf)| median 0.838 | <top|P|g>^2 median 0.682
+N=3 beta_b=0.5 s=0.0: no negative-T zeros in 3000
+N=3 beta_b=0.5 s=0.1: 2/3000 with neg-T zero | pi-pulse zero exists 0.50, parity agree 1.00; anti-passive exists 0.50, parity agree 1.00 | beta0*/|beta*| median 1.263 (within 10%: 0.00) | naive residual |a|/|a(T=inf)| median 0.812 | <top|P|g>^2 median 0.998
+N=3 beta_b=0.5 s=0.3: 9/3000 with neg-T zero | pi-pulse zero exists 1.00, parity agree 1.00; anti-passive exists 1.00, parity agree 1.00 | beta0*/|beta*| median 2.244 (within 10%: 0.00) | naive residual |a|/|a(T=inf)| median 1.730 | <top|P|g>^2 median 0.949
+N=3 beta_b=0.5 s=1.0: 48/3000 with neg-T zero | pi-pulse zero exists 0.48, parity agree 0.38; anti-passive exists 1.00, parity agree 1.00 | beta0*/|beta*| median 0.856 (within 10%: 0.13) | naive residual |a|/|a(T=inf)| median 1.209 | <top|P|g>^2 median 0.467
+N=3 beta_b=2.0 s=0.0: no negative-T zeros in 3000
+N=3 beta_b=2.0 s=0.1: no negative-T zeros in 3000
+N=3 beta_b=2.0 s=0.3: 6/3000 with neg-T zero | pi-pulse zero exists 0.83, parity agree 0.83; anti-passive exists 1.00, parity agree 1.00 | beta0*/|beta*| median 1.499 (within 10%: 0.00) | naive residual |a|/|a(T=inf)| median 2.234 | <top|P|g>^2 median 0.938
+N=3 beta_b=2.0 s=1.0: 31/3000 with neg-T zero | pi-pulse zero exists 0.42, parity agree 0.39; anti-passive exists 1.00, parity agree 1.00 | beta0*/|beta*| median 1.498 (within 10%: 0.15) | naive residual |a|/|a(T=inf)| median 0.793 | <top|P|g>^2 median 0.412
+time 193.6s on 12 processes

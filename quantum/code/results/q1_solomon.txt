@@ -1,0 +1,88 @@
+
+== homonuclear, J=0: E=[-1.  0.  0.  1.]
+ bb*w=0.1:
+    mode1 lam=-10.008 zeros=[] |a(-bb)|/max=5.5e-02
+    mode2 lam=-11.975 zeros=[-0.1664] |a(-bb)|/max=3.2e-03
+    mode3 lam=-30.167 zeros=[] |a(-bb)|/max=9.0e-02
+ bb*w=0.5:
+    mode1 lam=-10.188 zeros=[] |a(-bb)|/max=5.6e-02
+    mode2 lam=-11.505 zeros=[-0.81] |a(-bb)|/max=6.5e-02
+    mode3 lam=-34.123 zeros=[] |a(-bb)|/max=3.2e-01
+ bb*w=1.0:
+    mode1 lam=-10.766 zeros=[] |a(-bb)|/max=4.8e-01
+    mode2 lam=-10.855 zeros=[-1.5573] |a(-bb)|/max=2.0e-01
+    mode3 lam=-46.476 zeros=[] |a(-bb)|/max=5.1e-01
+ bb*w=2.0:
+    mode1 lam=-11.543 zeros=[-3.2025] |a(-bb)|/max=3.4e-01
+    mode2 lam=-13.258 zeros=[] |a(-bb)|/max=2.8e-02
+    mode3 lam=-106.525 zeros=[] |a(-bb)|/max=7.7e-01
+ bb*w=4.0:
+    mode1 lam=-23.373 zeros=[] |a(-bb)|/max=1.3e-01
+    mode2 lam=-26.573 zeros=[] |a(-bb)|/max=9.2e-01
+    mode3 lam=-699.744 zeros=[] |a(-bb)|/max=9.6e-01
+
+== homo, J=0.05: E=[-0.95 -0.05 -0.05  1.05]
+ bb*w=0.1:
+    mode1 lam=-9.978 zeros=[] |a(-bb)|/max=2.0e-01
+    mode2 lam=-11.975 zeros=[0.0344] |a(-bb)|/max=6.5e-03
+    mode3 lam=-30.198 zeros=[] |a(-bb)|/max=9.0e-02
+ bb*w=0.5:
+    mode1 lam=-10.036 zeros=[] |a(-bb)|/max=2.2e-01
+    mode2 lam=-11.489 zeros=[-0.587] |a(-bb)|/max=1.8e-02
+    mode3 lam=-34.300 zeros=[] |a(-bb)|/max=3.3e-01
+ bb*w=1.0:
+    mode1 lam=-10.436 zeros=[] |a(-bb)|/max=8.4e-02
+    mode2 lam=-10.742 zeros=[-1.2601] |a(-bb)|/max=9.2e-02
+    mode3 lam=-46.953 zeros=[] |a(-bb)|/max=5.4e-01
+ bb*w=2.0:
+    mode1 lam=-10.917 zeros=[-2.5741] |a(-bb)|/max=2.1e-01
+    mode2 lam=-12.377 zeros=[] |a(-bb)|/max=7.4e-03
+    mode3 lam=-108.218 zeros=[] |a(-bb)|/max=8.0e-01
+ bb*w=4.0:
+    mode1 lam=-19.464 zeros=[] |a(-bb)|/max=1.0e-01
+    mode2 lam=-22.481 zeros=[] |a(-bb)|/max=6.2e-01
+    mode3 lam=-709.556 zeros=[] |a(-bb)|/max=9.8e-01
+
+== hetero w2/w1=0.25 (1H-13C): E=[-0.625 -0.375  0.375  0.625]
+ bb*w=0.1:
+    mode1 lam=-9.998 zeros=[11.5162] |a(-bb)|/max=1.2e-01
+    mode2 lam=-12.001 zeros=[-0.5436] |a(-bb)|/max=5.5e-03
+    mode3 lam=-30.066 zeros=[] |a(-bb)|/max=5.9e-02
+ bb*w=0.5:
+    mode1 lam=-9.936 zeros=[5.0443] |a(-bb)|/max=4.2e-01
+    mode2 lam=-12.065 zeros=[-2.8984] |a(-bb)|/max=1.4e-01
+    mode3 lam=-31.652 zeros=[] |a(-bb)|/max=2.3e-01
+ bb*w=1.0:
+    mode1 lam=-9.612 zeros=[2.373] |a(-bb)|/max=4.6e-01
+    mode2 lam=-12.589 zeros=[-6.3464] |a(-bb)|/max=6.3e-01
+    mode3 lam=-36.551 zeros=[] |a(-bb)|/max=3.6e-01
+ bb*w=2.0:
+    mode1 lam=-8.586 zeros=[0.2845] |a(-bb)|/max=3.7e-01
+    mode2 lam=-15.827 zeros=[-15.3604] |a(-bb)|/max=1.0e+00
+    mode3 lam=-56.982 zeros=[] |a(-bb)|/max=5.3e-01
+ bb*w=4.0:
+    mode1 lam=-7.682 zeros=[-1.4408] |a(-bb)|/max=3.3e-01
+    mode2 lam=-33.335 zeros=[] |a(-bb)|/max=8.1e-01
+    mode3 lam=-174.245 zeros=[] |a(-bb)|/max=7.2e-01
+
+== homo + 2% shift: E=[-1.01  0.01 -0.01  1.01]
+ bb*w=0.1:
+    mode1 lam=-10.008 zeros=[3.8887] |a(-bb)|/max=1.9e-01
+    mode2 lam=-11.975 zeros=[-0.1665] |a(-bb)|/max=3.3e-03
+    mode3 lam=-30.171 zeros=[] |a(-bb)|/max=9.0e-02
+ bb*w=0.5:
+    mode1 lam=-10.192 zeros=[1.0158] |a(-bb)|/max=3.7e-01
+    mode2 lam=-11.498 zeros=[-0.8104] |a(-bb)|/max=6.7e-02
+    mode3 lam=-34.205 zeros=[] |a(-bb)|/max=3.3e-01
+ bb*w=1.0:
+    mode1 lam=-10.761 zeros=[-1.4715] |a(-bb)|/max=1.7e-01
+    mode2 lam=-10.868 zeros=[-1.577] |a(-bb)|/max=2.1e-01
+    mode3 lam=-46.815 zeros=[] |a(-bb)|/max=5.2e-01
+ bb*w=2.0:
+    mode1 lam=-11.581 zeros=[-3.2068] |a(-bb)|/max=3.4e-01
+    mode2 lam=-13.339 zeros=[-4.5367] |a(-bb)|/max=5.1e-01
+    mode3 lam=-108.453 zeros=[] |a(-bb)|/max=7.8e-01
+ bb*w=4.0:
+    mode1 lam=-23.718 zeros=[] |a(-bb)|/max=1.3e-01
+    mode2 lam=-27.105 zeros=[] |a(-bb)|/max=1.4e-01
+    mode3 lam=-727.378 zeros=[] |a(-bb)|/max=9.7e-01

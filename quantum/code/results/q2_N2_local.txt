@@ -1,0 +1,9 @@
+N=2 beta_b=0.5 local    n=1000: slow complex 0.91, slow invisible to Gibbs 0.00, slowest visible complex 0.913
+   real visible (87): neg-T zero 0.046, pos-T zero 0.874, sign rule 87/87, Laguerre bound 87/87, non-hermitian 0
+   inversion: anti-passive zero 0.057 parity-agree 87/87; pi-pulse zero 0.253 parity-agree 61/87; beta0*/|beta*| (single zeros, n=0): median nan, IQR nan-nan
+   complex visible: min|a| on beta<0 / max|a|: median 0.317, 10% 0.065, <0.01: 0.016
+N=2 beta_b=2.0 local    n=1000: slow complex 0.93, slow invisible to Gibbs 0.00, slowest visible complex 0.933
+   real visible (67): neg-T zero 0.030, pos-T zero 0.821, sign rule 67/67, Laguerre bound 67/67, non-hermitian 0
+   inversion: anti-passive zero 0.045 parity-agree 67/67; pi-pulse zero 0.179 parity-agree 53/67; beta0*/|beta*| (single zeros, n=0): median nan, IQR nan-nan
+   complex visible: min|a| on beta<0 / max|a|: median 0.388, 10% 0.045, <0.01: 0.019
+time 5.9s

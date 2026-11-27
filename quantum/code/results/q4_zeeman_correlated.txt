@@ -1,0 +1,17 @@
+N=2 hetero 2body  beta_b=0.5: neg-T zero 0.353  pos-T zero 0.034  slowest invisible 0.47  S>=2 0.50 | beta*/beta_b median -1.69 IQR -2.65..-1.27
+N=2 hetero 2body  beta_b=2.0: neg-T zero 0.071  pos-T zero 0.000  slowest invisible 0.52  S>=2 0.11 | beta*/beta_b median -1.39 IQR -1.78..-1.16
+N=2 hetero +1body beta_b=0.5: neg-T zero 0.069  pos-T zero 0.029  slowest invisible 0.32  S>=2 0.37 | beta*/beta_b median -2.02 IQR -3.39..-1.36
+N=2 hetero +1body beta_b=2.0: neg-T zero 0.011  pos-T zero 0.004  slowest invisible 0.57  S>=2 0.14 | beta*/beta_b median -1.23 IQR -1.91..-0.30
+N=2 homo  2body  beta_b=0.5: neg-T zero 0.790  pos-T zero 0.000  slowest invisible 0.15  S>=2 0.79 | beta*/beta_b median -1.23 IQR -1.59..-1.09
+N=2 homo  2body  beta_b=2.0: neg-T zero 0.141  pos-T zero 0.000  slowest invisible 0.29  S>=2 0.14 | beta*/beta_b median -1.17 IQR -1.31..-1.07
+N=2 homo  +1body beta_b=0.5: neg-T zero 0.116  pos-T zero 0.000  slowest invisible 0.41  S>=2 0.12 | beta*/beta_b median -2.26 IQR -2.86..-1.66
+N=2 homo  +1body beta_b=2.0: neg-T zero 0.000  pos-T zero 0.000  slowest invisible 0.66  S>=2 0.00 | beta*/beta_b median nan IQR nan..nan
+N=3 hetero 2body  beta_b=0.5: neg-T zero 0.043  pos-T zero 0.053  slowest invisible 0.21  S>=2 0.78 | beta*/beta_b median -2.72 IQR -4.89..-1.34
+N=3 hetero 2body  beta_b=2.0: neg-T zero 0.002  pos-T zero 0.002  slowest invisible 0.50  S>=2 0.21 | beta*/beta_b median -0.38 IQR -0.59..-0.33
+N=3 hetero +1body beta_b=0.5: neg-T zero 0.038  pos-T zero 0.051  slowest invisible 0.24  S>=2 0.78 | beta*/beta_b median -2.71 IQR -4.36..-0.95
+N=3 hetero +1body beta_b=2.0: neg-T zero 0.003  pos-T zero 0.002  slowest invisible 0.57  S>=2 0.30 | beta*/beta_b median -0.22 IQR -0.29..-0.12
+N=3 homo  2body  beta_b=0.5: neg-T zero 0.009  pos-T zero 0.001  slowest invisible 0.17  S>=2 0.39 | beta*/beta_b median -1.13 IQR -1.94..-0.58
+N=3 homo  2body  beta_b=2.0: neg-T zero 0.000  pos-T zero 0.000  slowest invisible 0.51  S>=2 0.00 | beta*/beta_b median nan IQR nan..nan
+N=3 homo  +1body beta_b=0.5: neg-T zero 0.011  pos-T zero 0.005  slowest invisible 0.43  S>=2 0.02 | beta*/beta_b median -2.03 IQR -2.66..-1.18
+N=3 homo  +1body beta_b=2.0: neg-T zero 0.000  pos-T zero 0.000  slowest invisible 0.73  S>=2 0.00 | beta*/beta_b median nan IQR nan..nan
+time 59.7s on 12 processes

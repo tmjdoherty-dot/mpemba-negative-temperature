@@ -1,0 +1,21 @@
+N=2 2body only: n=600, energy-mode residual median 1.8e-06, slow visible mode even: 1.00, odd: 0.00, predicted zero (even & lam<mu): 1.00
+   beta_b=0.01 : neg-T zero 0.24; predicted & found 144, rel. error median 4.34e+02 90% 1.90e+03; zero but not predicted nan; predicted but no zero 0.76; pos-only zero 0.00
+   beta_b=0.1  : neg-T zero 0.26; predicted & found 155, rel. error median 4.18e+01 90% 1.87e+02; zero but not predicted nan; predicted but no zero 0.74; pos-only zero 0.00
+   beta_b=0.3  : neg-T zero 0.24; predicted & found 143, rel. error median 1.34e+01 90% 6.34e+01; zero but not predicted nan; predicted but no zero 0.76; pos-only zero 0.01
+   beta_b=1.0  : neg-T zero 0.28; predicted & found 165, rel. error median 3.90e+00 90% 1.83e+01; zero but not predicted nan; predicted but no zero 0.72; pos-only zero 0.02
+N=2 +1body: n=600, energy-mode residual median 1.7e-06, slow visible mode even: 0.94, odd: 0.06, predicted zero (even & lam<mu): 0.94
+   beta_b=0.01 : neg-T zero 0.94; predicted & found 566, rel. error median 5.95e-04 90% 1.17e-03; zero but not predicted 0.00; predicted but no zero 0.00; pos-only zero 0.00
+   beta_b=0.1  : neg-T zero 0.93; predicted & found 555, rel. error median 2.53e-03 90% 2.53e-02; zero but not predicted 0.00; predicted but no zero 0.02; pos-only zero 0.00
+   beta_b=0.3  : neg-T zero 0.85; predicted & found 509, rel. error median 2.16e-02 90% 1.66e-01; zero but not predicted 0.00; predicted but no zero 0.10; pos-only zero 0.00
+   beta_b=1.0  : neg-T zero 0.46; predicted & found 278, rel. error median 1.35e-01 90% 5.74e-01; zero but not predicted 0.00; predicted but no zero 0.51; pos-only zero 0.00
+N=3 2body only: n=600, energy-mode residual median 1.9e-06, slow visible mode even: 0.00, odd: 1.00, predicted zero (even & lam<mu): 0.00
+   beta_b=0.01 : neg-T zero 0.00; predicted & found 0, rel. error median nan 90% nan; zero but not predicted 0.00; predicted but no zero nan; pos-only zero 0.00
+   beta_b=0.1  : neg-T zero 0.00; predicted & found 0, rel. error median nan 90% nan; zero but not predicted 0.00; predicted but no zero nan; pos-only zero 0.00
+   beta_b=0.3  : neg-T zero 0.00; predicted & found 0, rel. error median nan 90% nan; zero but not predicted 0.00; predicted but no zero nan; pos-only zero 0.00
+   beta_b=1.0  : neg-T zero 0.00; predicted & found 0, rel. error median nan 90% nan; zero but not predicted 0.00; predicted but no zero nan; pos-only zero 0.00
+N=3 +1body: n=600, energy-mode residual median 1.9e-06, slow visible mode even: 0.02, odd: 0.98, predicted zero (even & lam<mu): 0.02
+   beta_b=0.01 : neg-T zero 0.02; predicted & found 12, rel. error median 1.47e-02 90% 8.60e-02; zero but not predicted 0.00; predicted but no zero 0.08; pos-only zero 0.00
+   beta_b=0.1  : neg-T zero 0.01; predicted & found 3, rel. error median 4.46e-01 90% 8.14e-01; zero but not predicted 0.00; predicted but no zero 0.77; pos-only zero 0.00
+   beta_b=0.3  : neg-T zero 0.00; predicted & found 0, rel. error median nan 90% nan; zero but not predicted 0.00; predicted but no zero 1.00; pos-only zero 0.00
+   beta_b=1.0  : neg-T zero 0.00; predicted & found 0, rel. error median nan 90% nan; zero but not predicted 0.00; predicted but no zero 1.00; pos-only zero 0.00
+time 17.2s on 12 processes
