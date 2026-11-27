@@ -1,0 +1,5 @@
+arr_unif    /sparse: 1813 weak extrema | Rolle 0.958 | hotter zero at positive T 0.440, at negative T 0.619 (|T|>=T_b: 0.443) | ONLY at negative T (hidden shadow) 0.517
+glauber_exp /path  : 2683 weak extrema | Rolle 0.982 | hotter zero at positive T 0.501, at negative T 0.531 (|T|>=T_b: 0.485) | ONLY at negative T (hidden shadow) 0.482
+metro       /grid  : 2242 weak extrema | Rolle 0.965 | hotter zero at positive T 0.429, at negative T 0.642 (|T|>=T_b: 0.489) | ONLY at negative T (hidden shadow) 0.536
+gauss_logn  /full  : 737 weak extrema | Rolle 0.936 | hotter zero at positive T 0.395, at negative T 0.617 (|T|>=T_b: 0.453) | ONLY at negative T (hidden shadow) 0.541
+23s

@@ -1,0 +1,16 @@
+--- S-B check, F=25, big domain (no walls in effect for T<=50) ---
+A F=25 (S-B)                       slopes L/R   7.5/ 25.0 dom [-40,15] n=27501 lam2 4.6334e-01 lam3 8.089 | zeros T: -18.359, +11.883 | extrema T: -73.436, +3.063 | top wall: R
+--- morph: shallow-side wall 0.3 past the right join, deep-side wall at distance D past the left join ---
+joins xl=-1.3188 xr=1.6835
+D=0.1                              slopes L/R   7.5/ 25.0 dom [-1.4188234576056702,1.983456149036714] n=1702 lam2 4.7048e-01 lam3 8.224 | zeros T:  | extrema T:  | top wall: R
+D=0.3                              slopes L/R   7.5/ 25.0 dom [-1.6188234576056701,1.983456149036714] n=1802 lam2 4.6493e-01 lam3 8.137 | zeros T:  | extrema T:  | top wall: R
+D=0.5                              slopes L/R   7.5/ 25.0 dom [-1.81882345760567,1.983456149036714] n=1902 lam2 4.6370e-01 lam3 8.107 | zeros T:  | extrema T:  | top wall: R
+D=0.8                              slopes L/R   7.5/ 25.0 dom [-2.11882345760567,1.983456149036714] n=2052 lam2 4.6338e-01 lam3 8.093 | zeros T:  | extrema T:  | top wall: R
+D=1.0                              slopes L/R   7.5/ 25.0 dom [-2.31882345760567,1.983456149036714] n=2152 lam2 4.6335e-01 lam3 8.090 | zeros T:  | extrema T:  | top wall: R
+D=1.5                              slopes L/R   7.5/ 25.0 dom [-2.81882345760567,1.983456149036714] n=2402 lam2 4.6334e-01 lam3 8.089 | zeros T:  | extrema T: -7.165, +3.479 | top wall: R
+D=2                                slopes L/R   7.5/ 25.0 dom [-3.31882345760567,1.983456149036714] n=2652 lam2 4.6334e-01 lam3 8.089 | zeros T: +60.010 | extrema T: +3.127 | top wall: L
+D=3                                slopes L/R   7.5/ 25.0 dom [-4.31882345760567,1.983456149036714] n=3152 lam2 4.6334e-01 lam3 8.089 | zeros T: +13.132 | extrema T: +3.021 | top wall: L
+D=5                                slopes L/R   7.5/ 25.0 dom [-6.31882345760567,1.983456149036714] n=4152 lam2 4.6334e-01 lam3 8.089 | zeros T: +10.282 | extrema T: +3.010 | top wall: L
+D=10                               slopes L/R   7.5/ 25.0 dom [-11.31882345760567,1.983456149036714] n=6652 lam2 4.6334e-01 lam3 8.089 | zeros T: +9.866 | extrema T: +3.010 | top wall: L
+D=20                               slopes L/R   7.5/ 25.0 dom [-21.31882345760567,1.983456149036714] n=11652 lam2 4.6334e-01 lam3 8.089 | zeros T: +9.832 | extrema T: +3.010 | top wall: L
+D=40                               slopes L/R   7.5/ 25.0 dom [-41.31882345760567,1.983456149036714] n=21652 lam2 4.6334e-01 lam3 8.089 | zeros T: +9.832 | extrema T: +3.010 | top wall: L
