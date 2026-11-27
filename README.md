@@ -2,6 +2,20 @@
 
 Author: Thomas Doherty, with computational and Theory assistance from Claude (Anthropic)
 
+## questions
+
+**Isn't negative temperature unphysical in Langevin dynamics? It would mean negative diffusion.**
+Only if the *bath* were at negative temperature, and here it never is. The bath always stays at its usual positive temperature. Only the initial state is at negative temperature, and in a bounded box that's an ordinary, normalizable distribution weighted toward high energy (∝ e^{|β|V}). The dynamics after the quench are the standard ones.
+
+**How would you prepare a negative-temperature start?**
+Hold the particle at the bath temperature in the inverted, rescaled potential κV with κ < 0, then switch to V. For the wall geometry, the hidden zero needs an inverted potential only about 6.4 k_BT_b deep (see "How to see it in a lab").
+
+**Is that still a *thermal* Mpemba effect?**
+That's an open question. The start has the exact Gibbs form at β < 0, but it's prepared by changing the potential, not by heating. (The same rescaling gives any positive-temperature start too.) How the field should classify it? I wouldn't know!
+
+**How do you order "hot" and "cold" when T can be negative?**
+By β = 1/T, not T. Smaller β is hotter, so every negative temperature is hotter than T = ∞, and the β line runs continuously from the ground state (β = +∞) through T = ∞ (β = 0) to the top state (β = −∞).
+
 ## Summary
 
 If the overlap a₂ is followed along the whole inverse-temperature line, through β = 0 (T = ±∞) into β < 0, the Mpemba temperatures become points that move continuously as the potential changes. The wall result ([arXiv:2604.01543](https://arxiv.org/html/2604.01543)) and the linear-tail result ([arXiv:2609.32871](https://arxiv.org/html/2609.32871)) then look like two stages of one zero pair.
