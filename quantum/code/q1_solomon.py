@@ -3,7 +3,7 @@
 detailed balance at beta_b via exp(-beta_b dE/2). Gibbs family over the whole beta line:
 where are the zeros of a2(beta) for the slowest mode, and of the slowest VISIBLE mode?"""
 import numpy as np, sys, os
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'code'))  # ../../code/mpemba_core.py
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'classical', 'code'))  # ../../classical/code/mpemba_core.py
 from mpemba_core import slow_modes, real_zeros, a2_of_beta
 
 # states: 0=uu,1=ud,2=du,3=dd ; s=+1 for u

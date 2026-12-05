@@ -1,0 +1,28 @@
+m2_wall_negT.py:42: RuntimeWarning: divide by zero encountered in divide
+  lsym = W[:, 1] / np.sqrt(pi)
+m2_wall_negT.py:42: RuntimeWarning: divide by zero encountered in divide
+  lsym = W[:, 1] / np.sqrt(pi)
+m2_wall_negT.py:42: RuntimeWarning: divide by zero encountered in divide
+  lsym = W[:, 1] / np.sqrt(pi)
+m2_wall_negT.py:42: RuntimeWarning: divide by zero encountered in divide
+  lsym = W[:, 1] / np.sqrt(pi)
+m2_wall_negT.py:42: RuntimeWarning: divide by zero encountered in divide
+  lsym = W[:, 1] / np.sqrt(pi)
+m2_wall_negT.py:42: RuntimeWarning: divide by zero encountered in divide
+  lsym = W[:, 1] / np.sqrt(pi)
+51s
+L-=1.20 L+=2.40 nx=    7962 V(L+)=    22.18 V(-L-)=  0.43 deep-wall-top=True | T_M (weak) 2.346 | T* (neg zero) -3.318 | pos zeros - | extrema at beta<0: -
+L-=1.40 L+=2.80 nx=   14751 V(L+)=    46.23 V(-L-)=  1.20 deep-wall-top=True | T_M (weak) 2.539 | T* (neg zero) -7.119 | pos zeros - | extrema at beta<0: -
+L-=1.60 L+=3.20 nx=   25165 V(L+)=    84.74 V(-L-)=  2.75 deep-wall-top=True | T_M (weak) 3.256 | T* (neg zero) -13.194 | pos zeros - | extrema at beta<0: -
+L-=1.80 L+=3.60 nx=   40310 V(L+)=   142.32 V(-L-)=  5.38 deep-wall-top=True | T_M (weak) 4.447 | T* (neg zero) -22.278 | pos zeros - | extrema at beta<0: -
+L-=2.00 L+=4.00 nx=   61440 V(L+)=   224.20 V(-L-)=  9.40 deep-wall-top=True | T_M (weak) 6.133 | T* (neg zero) -35.191 | pos zeros - | extrema at beta<0: -
+L-=2.20 L+=4.40 nx=   89954 V(L+)=   336.21 V(-L-)= 15.19 deep-wall-top=True | T_M (weak) 8.380 | T* (neg zero) -52.852 | pos zeros - | extrema at beta<0: -
+L-=2.40 L+=4.80 nx=  127401 V(L+)=   484.80 V(-L-)= 23.14 deep-wall-top=True | T_M (weak) 11.273 | T* (neg zero) -76.277 | pos zeros - | extrema at beta<0: -
+L-=2.60 L+=5.20 nx=  175478 V(L+)=   677.04 V(-L-)= 33.70 deep-wall-top=True | T_M (weak) 14.911 | T* (neg zero) -106.576 | pos zeros - | extrema at beta<0: -
+L-=2.80 L+=5.60 nx=  236027 V(L+)=   920.61 V(-L-)= 47.35 deep-wall-top=True | T_M (weak) 19.401 | T* (neg zero) -144.959 | pos zeros - | extrema at beta<0: -
+L-=3.00 L+=6.00 nx=  311040 V(L+)=  1223.80 V(-L-)= 64.60 deep-wall-top=True | T_M (weak) 24.859 | T* (neg zero) -192.733 | pos zeros - | extrema at beta<0: -
+L-=3.30 L+=6.60 nx=  455393 V(L+)=  1810.03 V(-L-)= 98.47 deep-wall-top=True | T_M (weak) 35.132 | T* (neg zero) -285.087 | pos zeros - | extrema at beta<0: -
+L-=3.60 L+=7.20 nx=  644972 V(L+)=  2583.27 V(-L-)=143.76 deep-wall-top=True | T_M (weak) 48.308 | T* (neg zero) -406.879 | pos zeros - | extrema at beta<0: -
+
+fit beta_M L^4 = 2.2439 ln L + 0.8468  (C1 = 2.2439, C2 = 1.4585); rms rel resid 0.133
+T_M = 24 at L- ~ 2.972 (L+ = 5.943); there T* ~ -185.958
