@@ -1,0 +1,7 @@
+A F=3                              slopes L/R   0.9/  3.0 dom [-200.0,60.0] n=65001 lam2 2.0275e-01 lam3 0.203 | zeros T:  | extrema T:  | top wall: L
+A F=5                              slopes L/R   1.5/  5.0 dom [-120.0,36.0] n=39001 lam2 3.5483e-01 lam3 0.563 | zeros T: +1.519 | extrema T: +1.238 | top wall: L
+A F=8                              slopes L/R   2.4/  8.0 dom [-75.0,22.5] n=24376 lam2 4.0922e-01 lam3 1.442 | zeros T: +2.864 | extrema T: +1.682 | top wall: L
+A F=10                             slopes L/R   3.0/ 10.0 dom [-60.0,18.0] n=19501 lam2 4.2722e-01 lam3 2.253 | zeros T: +3.708 | extrema T: +1.878 | top wall: L
+A F=15                             slopes L/R   4.5/ 15.0 dom [-40.0,15] n=13751 lam2 4.4962e-01 lam3 5.069 | zeros T: +6.007 | extrema T: +2.293 | top wall: R
+A F=20                             slopes L/R   6.0/ 20.0 dom [-30,15] n=11251 lam2 4.5898e-01 lam3 7.931 | zeros T: +8.745 | extrema T: +2.678 | top wall: R
+A F=30                             slopes L/R   9.0/ 30.0 dom [-30,15] n=16876 lam2 4.6548e-01 lam3 8.139 | zeros T: +15.440 | extrema T: +3.443 | top wall: R

@@ -1,0 +1,6 @@
+Langevin edge model (n=60, d1=0, d2=0, D_x/D_y=1e-3, T_b=W): peak |a2| = 2.466 x |a2(T=inf)| at beta_c W = -3.44 (T_c = -0.2908 W)
+lambda2/lambda3 = 0.2562
+ hotter start beta W = -10 (|a2| 1.524 x T=inf): L1 at t=0 0.511 vs 0.365; overtakes at t*lambda2 = 0.002; eps 0.01: saves 0.45/lambda2 (1.18x); eps 0.001: saves 0.42/lambda2 (1.09x); eps 0.0001: saves 0.61/lambda2 (1.09x);
+ hotter start beta W = -20 (|a2| 1.153 x T=inf): L1 at t=0 0.529 vs 0.365; overtakes at t*lambda2 = 0.002; eps 0.01: saves 0.75/lambda2 (1.34x); eps 0.001: saves 0.72/lambda2 (1.16x); eps 0.0001: saves 0.76/lambda2 (1.11x);
+ hotter start beta W = -50 (|a2| 1.035 x T=inf): L1 at t=0 0.532 vs 0.365; overtakes at t*lambda2 = 0.002; eps 0.01: saves 0.84/lambda2 (1.39x); eps 0.001: saves 0.90/lambda2 (1.21x); eps 0.0001: saves 0.90/lambda2 (1.13x);
+ for reference T=inf start: L1 at t=0 0.102; overtakes the T_c start at t*lambda2 = 0.001

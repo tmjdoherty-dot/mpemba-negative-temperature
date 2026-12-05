@@ -1,0 +1,6 @@
+rand_spread     n=3000: forced (r<=1) 0; forced & weak 0; weak total 510; weak but not forced 510; median r (weak) 5.705, (not weak) 4.738
+rand_unif       n=2000: forced (r<=1) 0; forced & weak 0; weak total 5; weak but not forced 5; median r (weak) 2.039, (not weak) 4.720
+delta_scan      n=2000: forced (r<=1) 0; forced & weak 0; weak total 100; weak but not forced 100; median r (weak) 2.417, (not weak) 4.710
+ring_unif       n=120: forced (r<=1) 0; forced & weak 0; weak total 0; weak but not forced 0; median r (weak) nan, (not weak) 7.291
+ctrl_indep      n=1000: forced (r<=1) 0; forced & weak 0; weak total 0; weak but not forced 0; median r (weak) nan, (not weak) 5.253
+ctrl_meanfield  n=600: forced (r<=1) 0; forced & weak 0; weak total 0; weak but not forced 0; median r (weak) nan, (not weak) 5.995

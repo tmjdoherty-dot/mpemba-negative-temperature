@@ -1,3 +1,0 @@
-A: steep on shallow (right)        slopes L/R  15.0/ 50.0 dom [-40,20] n=30001 lam2 4.6749e-01 lam3 8.179 | zeros T: -258.082, +32.499 | extrema T: +913.515, +5.044 | top wall: R
-B: steep on deep (left)            slopes L/R  50.0/ 15.0 dom [-20,40] n=30001 lam2 4.6744e-01 lam3 8.179 | zeros T: -132.250 | extrema T: +1000.000 | top wall: L
-9.5s

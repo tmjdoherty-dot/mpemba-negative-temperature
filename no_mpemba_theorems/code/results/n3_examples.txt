@@ -1,0 +1,19 @@
+(a) delta* = max_y 2(1-s)(ys-1) = 0.199679 at y = 2.399357
+
+(b) two spins: J = 1, h_slow = 1 (edge), h_fast = 2, Gamma_slow/Gamma_fast = 0.01, Glauber, beta_b W = 1
+two-spin: T_b W^-1 = 1.000; a2 monotone on beta>0: True; zeros: 0
+  turn (largest |a2| locally) at beta_c W = -2.087 (T_c = -0.4791 W); dip at beta_d W = -2000.000 (T_d = -0.0005 W), |a2(d)|/|a2(c)| = 0.6060
+  |a2| at T=inf: 0.6015 of |a2(c)|; at T=-0: 0.6060
+  L1 at t=0: c 0.451, d 0.504; hotter start d is closer from t*lambda2 = 0.012
+   time to L1 < 0.01: c 3.664, d 3.126 (units 1/lambda2); ratio 1.172
+   time to L1 < 0.001: c 5.898, d 5.535 (units 1/lambda2); ratio 1.066
+   time to L1 < 0.0001: c 8.362, d 7.848 (units 1/lambda2); ratio 1.066
+
+(c) Langevin C+ deepest: k1=2.8078 k2=5.6440 c1=0.0000 c2=2.7535 g=2.8056 (d1=0.0008021, d2=1.012) D1=0.03656 D2=1 beta_b W=0.3
+langevin: T_b W^-1 = 3.333; a2 monotone on beta>0: True; zeros: 0
+  turn (largest |a2| locally) at beta_c W = -4.302 (T_c = -0.2324 W); dip at beta_d W = -18.834 (T_d = -0.0531 W), |a2(d)|/|a2(c)| = 0.7689
+  |a2| at T=inf: 0.1341 of |a2(c)|; at T=-0: 3.6641
+  L1 at t=0: c 0.758, d 1.067; hotter start d is closer from t*lambda2 = 0.087
+   time to L1 < 0.01: c 2.667, d 2.349 (units 1/lambda2); ratio 1.135
+   time to L1 < 0.001: c 5.032, d 4.723 (units 1/lambda2); ratio 1.066
+   time to L1 < 0.0001: c 7.365, d 7.135 (units 1/lambda2); ratio 1.032

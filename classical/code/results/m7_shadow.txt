@@ -1,0 +1,7 @@
+arr_unif/sparse: 10800 chains, 1550 with a weak direct extremum: Rolle (hotter real zero) 1497 (0.97), no real zero 53
+function_base.py:4655: RuntimeWarning: invalid value encountered in subtract
+  diff_b_a = subtract(b, a)
+   nearest complex zero to the extremum: median 4.149 [IQR 3.065-nan]  control (no-extremum chains, same beta): median inf [IQR nan-nan]  ratio 0.00; frac with a complex zero within |d|<0.5: 0.04 vs 0.00
+glauber_exp/path: 10800 chains, 2428 with a weak direct extremum: Rolle (hotter real zero) 2387 (0.98), no real zero 41
+   nearest complex zero to the extremum: median 2.521 [IQR 1.145-3.241]  control (no-extremum chains, same beta): median inf [IQR nan-nan]  ratio 0.00; frac with a complex zero within |d|<0.5: 0.10 vs 0.00
+470s

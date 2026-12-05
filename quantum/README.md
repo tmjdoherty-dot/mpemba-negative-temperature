@@ -1,8 +1,8 @@
-# Negative-temperature Mpemba starts in open quantum systems (draft)
+# Negative-temperature Mpemba starts in open quantum systems
 
-Author: Thomas Doherty, with computational and theory assistance from Claude (Anthropic)
+Author: Thomas Doherty, with computational and Theory assistance from Claude (Anthropic)
 
-The main write-up (`../README.md`) works with classical Markov chains and Langevin dynamics. There, a negative-temperature
+The classical write-up ([`../classical/`](../classical/README.md)) works with classical Markov chains and Langevin dynamics. There, a negative-temperature
 start is the one awkward step, because it has to be built by inverting the potential. Quantum spin systems avoid
 that step. Negative spin temperatures have been standard since Purcell and Pound (1951): a π pulse turns a positive-T spin state
 into a negative-T one. Lindblad (Davies) master equations then describe relaxation to a positive-temperature bath with no
@@ -13,7 +13,7 @@ protocol (positive-T bath, negative-T start). Everything is exact diagonalisatio
 
 1. **The β-line picture carries over exactly.** For a thermal start ρ_β = e^{−βH}/Z and *any* linear generator,
    a₂(β)·Z(β) = Σ_k d_k e^{−βE_k} with d_k = Tr(Π_k L₂): the level-traced energy-basis diagonal of the slow left
-   eigen-operator. The sign rule, the sign-change bound and Rolle (the "three exact facts" of the main README) hold
+   eigen-operator. The sign rule, the sign-change bound and Rolle (the "three exact facts" of the classical write-up) hold
    unchanged. In about 6,900 random instances across three generators, the sign rule held 100%.
 2. **What is quantum only restricts the effect.** Under Davies (secular) dynamics, oscillating coherence modes are invisible to every thermal start,
    at either sign of T. Under Bloch–Redfield (non-secular) or local-bath master equations, the slowest mode a thermal start can see is
@@ -223,7 +223,7 @@ long-lived singlet (r = 0.2) the gain is 1.4–2.1×.
 | Path | What it is |
 | --- | --- |
 | `code/qcore.py` | Shared tools: few-qubit operators, Davies / Bloch–Redfield / local Lindblad generators, left eigen-operators, a(β) on the whole line, zeros, level sums |
-| `code/q1_solomon.py` | Two dipolar spins in Solomon's rate form; zeros of each mode (uses `../../code/mpemba_core.py`) |
+| `code/q1_solomon.py` | Two dipolar spins in Solomon's rate form; zeros of each mode (uses `../../classical/code/mpemba_core.py`) |
 | `code/q2_generic.py` | Random 2–3 qubit systems under three generators; sign rule, visibility, complex slow modes, inversion protocols |
 | `code/q3_pipulse.py` | Global π pulse vs the true negative-T Gibbs family as interactions grow (12 processes) |
 | `code/q4_zeeman_correlated.py` | Zeeman H with two-body (dipolar-like) baths; where the zeros sit (12 processes) |

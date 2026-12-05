@@ -1,0 +1,34 @@
+| ensemble | n | l monotone | a2 monotone on β>0 | weak at β>0 | zeros β>0 / β<0 / cold | hot-side sign fixed | weak at β<0 | E-crossing β>0 pairs | E-crossing with β_h<0 |
+|---|---|---|---|---|---|---|---|---|---|
+| rand_spread | 3000 | 100.0% | 100.0% | 0.0% | 0 / 0 / 0 | 100.0% | 17.0% | 0.0% | 15.0% |
+| rand_unif | 2000 | 100.0% | 100.0% | 0.0% | 0 / 0 / 0 | 100.0% | 0.2% | 0.0% | 0.2% |
+| delta_scan | 2000 | 100.0% | 100.0% | 0.0% | 0 / 0 / 0 | 100.0% | 5.0% | 0.0% | 5.8% |
+| ring_unif | 120 | 100.0% | 100.0% | 0.0% | 0 / 0 / 0 | 100.0% | 0.0% | 0.0% | 0.0% |
+| ring_defect | 400 | 100.0% | 100.0% | 0.0% | 0 / 0 / 0 | 100.0% | 0.0% | 0.0% | 0.0% |
+| ring_fielddefect | 400 | 100.0% | 100.0% | 0.0% | 0 / 0 / 0 | 100.0% | 0.0% | 0.0% | 0.0% |
+| ctrl_indep | 1000 | 100.0% | 100.0% | 0.0% | 0 / 0 / 0 | 100.0% | 0.0% | 0.0% | 0.0% |
+| ctrl_meanfield | 600 | 100.0% | 100.0% | 0.0% | 0 / 0 / 0 | 100.0% | 0.0% | 0.0% | 0.0% |
+degenerate slow modes: 0
+weak: beta_c W [-142.483  -56.435  -14.394   -3.347   -2.245]
+weak: depth min|a|/|a(bc)|  [0.173 0.545 0.923 0.995 0.999]
+
+by bath (rand_spread):
+ bbW 0.3 763 20.6%
+ bbW 1 717 13.8%
+ bbW 3 787 19.2%
+ bbW 10 733 14.1%
+by N (rand_spread):
+ N 2 592 14.5%
+ N 3 559 19.1%
+ N 4 613 18.8%
+ N 6 586 16.4%
+ N 8 650 16.3%
+delta scan:
+ delta 0.0 394 25.4%
+ delta 0.1 429 0.0%
+ delta 0.3 376 0.0%
+ delta 1.0 387 0.0%
+ delta 3.0 414 0.0%
+mechanism (rand_spread + rand_unif + delta_scan): weak rate | slow spin != strong-field spin vs ==
+  mismatch: 12.7% 4330  match: 2.5% 2670
+by phi: {'glauber': '18.3%', 'metro': '17.9%', 'sym': '14.9%'}

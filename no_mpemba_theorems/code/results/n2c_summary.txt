@@ -1,0 +1,11 @@
+errors 0
+weak flag agreement with n=30: {45: '244/246', 60: '242/246'}
+weak at n=30: 186  still weak at n=60: 182
+depth n30 vs n60: median |diff| 0.0107  max 0.1602
+beta_c W rel diff n30 vs n60 median 0.0111
+all theorem checks at n=45/60: l_mono True  mono_pos True  zeros 0
+deepest n=60 dip: 0.0
+--- C+ class only ---
+n=45: weak flag agrees with n=30 in 207/207; flips: []
+n=60: weak flag agrees with n=30 in 207/207; flips: []
+weak at n=30 and n=60: 147  depth n60 quantiles [0.7689 0.8846 0.9674 0.9916 0.9964]  median |diff| 0.0114

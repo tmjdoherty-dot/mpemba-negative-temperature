@@ -1,0 +1,5 @@
+T>0 monotone: True  zeros: 0
+slow/fast rate 0.1: weak at beta<0 9/9; a2(-0)/a2(inf) median 1.0838 [1.054, 1.100]; depth median 0.488, deepest 0.179; peak/|a2(inf)| median 2.219
+slow/fast rate 0.01: weak at beta<0 9/9; a2(-0)/a2(inf) median 1.0078 [1.005, 1.009]; depth median 0.460, deepest 0.165; peak/|a2(inf)| median 2.192
+slow/fast rate 0.001: weak at beta<0 9/9; a2(-0)/a2(inf) median 1.0008 [1.001, 1.001]; depth median 0.457, deepest 0.164; peak/|a2(inf)| median 2.190
+slow/fast rate 0.0001: weak at beta<0 9/9; a2(-0)/a2(inf) median 1.0001 [1.000, 1.000]; depth median 0.457, deepest 0.164; peak/|a2(inf)| median 2.189

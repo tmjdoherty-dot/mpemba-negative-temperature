@@ -1,8 +1,0 @@
-L-=1.5 beta_b=  5.0: beta*=-0.05483 depth |beta*|dV =   3.49 k_BT_b | ln(pi_deep/pi_shallow) =   1.90 | 0.4 beta_b =   2.0 | depth - logodds = +1.59
-L-=1.5 beta_b= 10.0: beta*=-0.10154 depth |beta*|dV =   6.46 k_BT_b | ln(pi_deep/pi_shallow) =   3.91 | 0.4 beta_b =   4.0 | depth - logodds = +2.54
-L-=1.5 beta_b= 20.0: beta*=-0.17574 depth |beta*|dV =  11.18 k_BT_b | ln(pi_deep/pi_shallow) =   7.92 | 0.4 beta_b =   8.0 | depth - logodds = +3.26
-L-=1.5 beta_b=40.0: no negative zero
-L-=3.0 beta_b=  5.0: beta*=-0.00277 depth |beta*|dV =   3.39 k_BT_b | ln(pi_deep/pi_shallow) =   1.90 | 0.4 beta_b =   2.0 | depth - logodds = +1.49
-L-=3.0 beta_b= 10.0: beta*=-0.00519 depth |beta*|dV =   6.35 k_BT_b | ln(pi_deep/pi_shallow) =   3.91 | 0.4 beta_b =   4.0 | depth - logodds = +2.44
-L-=3.0 beta_b=20.0: no negative zero
-L-=3.0 beta_b=40.0: no negative zero
