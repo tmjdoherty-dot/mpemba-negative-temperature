@@ -1,0 +1,22 @@
+edge: n=1500 l_mono 100.0% mono_pos 100.0% weak_pos 0.0% zeros 0 WEAK beta<0 0.0%
+   d=0.0   slow bond at edge=True : weak 0.0% of 150, deepest 1.000
+   d=0.0   slow bond at edge=False: weak 0.0% of 157, deepest 1.000
+   d=0.01  slow bond at edge=True : weak 0.0% of 124, deepest 1.000
+   d=0.01  slow bond at edge=False: weak 0.0% of 157, deepest 1.000
+   d=0.03  slow bond at edge=True : weak 0.0% of 160, deepest 1.000
+   d=0.03  slow bond at edge=False: weak 0.0% of 151, deepest 1.000
+   d=0.1   slow bond at edge=True : weak 0.0% of 169, deepest 1.000
+   d=0.1   slow bond at edge=False: weak 0.0% of 149, deepest 1.000
+   d=0.3   slow bond at edge=True : weak 0.0% of 132, deepest 1.000
+   d=0.3   slow bond at edge=False: weak 0.0% of 151, deepest 1.000
+edge_wrongplace: n=1500 l_mono 100.0% mono_pos 100.0% weak_pos 0.0% zeros 0 WEAK beta<0 0.0%
+   d=0.0   slow bond at edge=True : weak 0.0% of 155, deepest 1.000
+   d=0.0   slow bond at edge=False: weak 0.0% of 155, deepest 1.000
+   d=0.01  slow bond at edge=True : weak 0.0% of 132, deepest 1.000
+   d=0.01  slow bond at edge=False: weak 0.0% of 152, deepest 1.000
+   d=0.03  slow bond at edge=True : weak 0.0% of 148, deepest 1.000
+   d=0.03  slow bond at edge=False: weak 0.0% of 139, deepest 1.000
+   d=0.1   slow bond at edge=True : weak 0.0% of 149, deepest 1.000
+   d=0.1   slow bond at edge=False: weak 0.0% of 167, deepest 1.000
+   d=0.3   slow bond at edge=True : weak 0.0% of 146, deepest 1.000
+   d=0.3   slow bond at edge=False: weak 0.0% of 157, deepest 1.000

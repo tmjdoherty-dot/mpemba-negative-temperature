@@ -1,0 +1,30 @@
+T>0 monotone all: True  l monotone all: True  zeros: 0  max const err 1.2e-13  max resid/lambda2 7.3e-07
+isotropic D (sparse backward solver). cell = dip % at n=60 / n=90 ('-' = no turn); gap = lambda2/lambda3 (n=90); inv = |beta_c|/beta_b (n=90)
+
+d1 = 0.0:  rows beta_b W, cols d2 = 3 | 10 | 30 | 100
+  3     | 0.7/0.8 (gap 0.67, inv 4.57) | 0.7/0.8 (gap 0.65, inv 4.42) | 0.7/0.8 (gap 0.64, inv 4.38) | 0.7/0.8 (gap 0.64, inv 4.35)
+  10    | 0.2/0.2 (gap 0.30, inv 1.99) | 0.2/0.2 (gap 0.26, inv 1.86) | 0.2/0.2 (gap 0.25, inv 1.80) | 0.2/0.2 (gap 0.25, inv 1.78)
+  30    | -/- (gap 0.36, inv -) | -/- (gap 0.28, inv -) | -/- (gap 0.26, inv -) | -/- (gap 0.25, inv -)
+  100   | -/- (gap 0.50, inv -) | -/- (gap 0.39, inv -) | -/- (gap 0.29, inv -) | -/- (gap 0.26, inv -)
+  300   | 1.2/0.5 (gap 0.50, inv 0.02) | 0.5/0.2 (gap 0.50, inv 0.02) | 0.3/0.1 (gap 0.40, inv 0.02) | 0.2/- (gap 0.29, inv -)
+
+d1 = 0.01:  rows beta_b W, cols d2 = 3 | 10 | 30 | 100
+  3     | -/- (gap 0.67, inv -) | -/- (gap 0.65, inv -) | -/- (gap 0.64, inv -) | -/- (gap 0.64, inv -)
+  10    | -/- (gap 0.30, inv -) | -/- (gap 0.26, inv -) | -/- (gap 0.25, inv -) | -/- (gap 0.25, inv -)
+  30    | -/- (gap 0.36, inv -) | -/- (gap 0.28, inv -) | -/- (gap 0.26, inv -) | -/- (gap 0.25, inv -)
+  100   | -/- (gap 0.50, inv -) | -/- (gap 0.39, inv -) | -/- (gap 0.29, inv -) | -/- (gap 0.26, inv -)
+  300   | 0.5/- (gap 0.50, inv -) | 0.2/- (gap 0.50, inv -) | 0.1/- (gap 0.40, inv -) | -/- (gap 0.29, inv -)
+
+d1 = 0.03:  rows beta_b W, cols d2 = 3 | 10 | 30 | 100
+  3     | -/- (gap 0.67, inv -) | -/- (gap 0.65, inv -) | -/- (gap 0.64, inv -) | -/- (gap 0.64, inv -)
+  10    | -/- (gap 0.30, inv -) | -/- (gap 0.26, inv -) | -/- (gap 0.25, inv -) | -/- (gap 0.25, inv -)
+  30    | -/- (gap 0.36, inv -) | -/- (gap 0.28, inv -) | -/- (gap 0.26, inv -) | -/- (gap 0.25, inv -)
+  100   | -/- (gap 0.50, inv -) | -/- (gap 0.39, inv -) | -/- (gap 0.29, inv -) | -/- (gap 0.26, inv -)
+  300   | -/- (gap 0.50, inv -) | -/- (gap 0.50, inv -) | -/- (gap 0.41, inv -) | -/- (gap 0.29, inv -)
+
+d1 = 0.1:  rows beta_b W, cols d2 = 3 | 10 | 30 | 100
+  3     | -/- (gap 0.68, inv -) | -/- (gap 0.65, inv -) | -/- (gap 0.65, inv -) | -/- (gap 0.64, inv -)
+  10    | -/- (gap 0.30, inv -) | -/- (gap 0.26, inv -) | -/- (gap 0.25, inv -) | -/- (gap 0.25, inv -)
+  30    | -/- (gap 0.37, inv -) | -/- (gap 0.29, inv -) | -/- (gap 0.26, inv -) | -/- (gap 0.25, inv -)
+  100   | -/- (gap 0.50, inv -) | -/- (gap 0.40, inv -) | -/- (gap 0.30, inv -) | -/- (gap 0.26, inv -)
+  300   | -/- (gap 0.50, inv -) | -/- (gap 0.50, inv -) | -/- (gap 0.41, inv -) | -/- (gap 0.29, inv -)

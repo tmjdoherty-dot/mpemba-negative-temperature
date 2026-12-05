@@ -1,0 +1,22 @@
+| ensemble | n | l monotone | a2 monotone on β>0 | weak at β>0 | zeros β>0 / β<0 / cold | hot-side sign fixed | weak on whole hot side |
+|---|---|---|---|---|---|---|---|
+| C+ | 1500 | 100.0% | 100.0% | 0.0% | 0 / 0 / 0 | 100.0% | 9.7% |
+| C+wide | 500 | 100.0% | 100.0% | 0.0% | 0 / 0 / 0 | 100.0% | 0.4% |
+| sep | 500 | 100.0% | 100.0% | 0.0% | 0 / 0 / 0 | 100.0% | 0.0% |
+| neg | 800 | 0.0% | 98.0% | 2.0% | 7 / 9 / 17 | 98.1% | 4.9% |
+| liu1d | 500 | 100.0% | 100.0% | 0.0% | 0 / 0 / 0 | 100.0% | 0.0% |
+ d1 in [0,0.01): weak (x slow) 48.0% of 196; (y slow) 0.0% of 181
+ d1 in [0.01,0.03): weak (x slow) 24.1% of 174; (y slow) 0.0% of 154
+ d1 in [0.03,0.1): weak (x slow) 2.7% of 256; (y slow) 0.4% of 261
+ d1 in [0.1,0.2): weak (x slow) 0.0% of 172; (y slow) 1.4% of 144
+ d1 in [0.2,0.5): weak (x slow) 0.0% of 44; (y slow) 0.0% of 30
+ d1 in [0.5,2.1): weak (x slow) 0.0% of 187; (y slow) 0.5% of 201
+ weak beta_c W [-12.48  -5.61  -4.25]  depth [0.818 0.912 0.977 0.998]
+ weak: d1 max 0.8204270369399027  d2 range 0.001108472446476938 1.9866441691985963
+Langevin C+: weak cases 147 ; slow coordinate's margin < fast's: 146 ; max slow margin 0.0572
+ slow margin [0,0.01): weak 48.0% of 200
+ slow margin [0.01,0.03): weak 23.1% of 182
+ slow margin [0.03,0.06): weak 5.9% of 153
+ slow margin [0.06,0.1): weak 0.0% of 139
+ slow margin [0.1,0.2): weak 0.0% of 205
+ slow margin [0.2,3): weak 0.0% of 1121
